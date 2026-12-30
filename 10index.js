@@ -31,4 +31,4 @@ app.delete('/employees/:id', (req, res) => {
     res.send("Employee Deleted");
 });
 
-app.listen(3000, () => console.log("Server runnig"));
+app.listen(3000, () => console.log("Server runni"));
